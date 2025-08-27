@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>German Learning App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🇩🇪 German Learning App</h1>
+    <p>Choose a module and start memorizing!</p>
+  </header>
+
+  <section class="module-selection">
+    <button class="module-btn" onclick="selectModule('nouns')">Nouns</button>
+    <button class="module-btn" onclick="selectModule('verbs')">Verbs</button>
+    <button class="module-btn" onclick="selectModule('small_words')">Small Words</button>
+  </section>
+
+  <section id="flashcard-container">
+    <div id="flashcard">
+      <p id="word">Select a module to start</p>
+      <p id="module-caption" class="caption"></p>
+      <div class="buttons">
+        <button id="toggle">Show Translation</button>
+        <button id="next">Next Word</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
